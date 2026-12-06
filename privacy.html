@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Huddle privacy policy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body><main>
+<header><img src="icon.jpg" alt=""><div><h1>Privacy policy</h1><div class="muted">Huddle · Last updated December 6, 2026</div></div></header>
+
+<p>Huddle is a personal, single-user app. It isn't sold, advertised, or offered to the public. This page explains what Huddle does with information, especially Gmail data it receives through Google's APIs.</p>
+
+<h2>What Huddle accesses</h2>
+<p>With the user's permission, Huddle's inbox helper (Sift) uses two Google permissions:</p>
+<ul>
+<li><strong>Read email</strong> (<code>gmail.readonly</code>): to read recent messages so it can sort them, summarize them, draft replies, and find to-dos.</li>
+<li><strong>Send email</strong> (<code>gmail.send</code>): to send a reply only when the user taps Send on a draft in the app.</li>
+</ul>
+<p>Huddle can't delete, archive, label, or otherwise change email.</p>
+
+<h2>How the data is used</h2>
+<ul>
+<li>Email content is used only to provide Sift's features to the user: sorting, short summaries, reply drafts, to-dos, and answering the user's questions about their own inbox.</li>
+<li>To do this, the text of recent emails is sent to Anthropic's Claude API for processing, under Anthropic's commercial terms. It isn't sent anywhere else.</li>
+<li>Email data is never sold, never used for advertising, and never shared with anyone other than the AI processing described above.</li>
+<li>No person reads the user's email, except the user.</li>
+</ul>
+
+<h2>Where it's stored</h2>
+<ul>
+<li>Huddle's server runs on the user's own Mac. Summaries, drafts, and to-dos are stored in a local database on that Mac.</li>
+<li>Google sign-in credentials are stored in the Mac's Keychain.</li>
+<li>The iPhone app connects only to that Mac, over the user's home network, using a private pairing key.</li>
+</ul>
+
+<h2>Removing access and data</h2>
+<ul>
+<li>Revoke Huddle's Gmail access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>Deleting Huddle's server folder and its Keychain entries removes all stored data.</li>
+</ul>
+
+<h2>Google API Services User Data Policy</h2>
+<p>Huddle's use and transfer of information received from Google APIs to any other app will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the date at the top will change too. Questions: open an issue on <a href="https://github.com/wormcat/huddle-app/issues">this project's GitHub page</a>.</p>
+
+<footer><a href="index.html">Huddle home</a></footer>
+</main></body>
+</html>
