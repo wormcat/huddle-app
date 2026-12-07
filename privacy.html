@@ -6,37 +6,56 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body><main>
-<header><img src="icon.jpg" alt=""><div><h1>Privacy policy</h1><div class="muted">Huddle · Last updated December 6, 2026</div></div></header>
+<header><img src="icon.jpg" alt=""><div><h1>Privacy policy</h1><div class="muted">Huddle · Last updated December 7, 2026</div></div></header>
 
 <p>Huddle is a personal, single-user app. It isn't sold, advertised, or offered to the public. This page explains what Huddle does with information, especially Gmail data it receives through Google's APIs.</p>
 
 <h2>What Huddle accesses</h2>
-<p>With the user's permission, Huddle's inbox helper (Sift) uses two Google permissions:</p>
+<p>With the user's permission, Huddle uses two Google permissions:</p>
 <ul>
-<li><strong>Read email</strong> (<code>gmail.readonly</code>): to read recent messages so it can sort them, summarize them, draft replies, and find to-dos.</li>
+<li><strong>Read email</strong> (<code>gmail.readonly</code>): to sort and summarize recent messages, draft replies, find to-dos and events, and answer the user's questions about their inbox.</li>
 <li><strong>Send email</strong> (<code>gmail.send</code>): to send a reply only when the user taps Send on a draft in the app.</li>
 </ul>
 <p>Huddle can't delete, archive, label, or otherwise change email.</p>
+<p>The user can also choose to turn on:</p>
+<ul>
+<li><strong>Email connections:</strong> specific kinds of email, such as card and bank alerts, receipts, travel confirmations and reservations, become reminders, calendar suggestions and a simple spending list. Huddle never signs in to those accounts and can't move money.</li>
+<li><strong>Location:</strong> an approximate area (rounded to about half a mile), shared only while the app is open, so helpers can suggest things nearby.</li>
+<li><strong>Calendar:</strong> the next three weeks of events from the calendars the user picks. Events are added only when the user taps Add.</li>
+<li><strong>Microphone:</strong> to turn speech into text, using Apple's speech recognition.</li>
+<li><strong>Notifications:</strong> a morning summary.</li>
+</ul>
 
 <h2>How the data is used</h2>
 <ul>
-<li>Email content is used only to provide Sift's features to the user: sorting, short summaries, reply drafts, to-dos, and answering the user's questions about their own inbox.</li>
-<li>To do this, the text of recent emails is sent to Anthropic's Claude API for processing, under Anthropic's commercial terms. It isn't sent anywhere else.</li>
-<li>Email data is never sold, never used for advertising, and never shared with anyone other than the AI processing described above.</li>
-<li>No person reads the user's email, except the user.</li>
+<li>Information is used only to provide Huddle's features to the user, and to test and improve how the helpers answer that user.</li>
+<li>It's never sold, never used for advertising, and never used by Huddle to train AI models.</li>
+<li>No person other than the user reads the user's email. When the user maintains the app with an AI coding assistant, that assistant may see some of this data while fixing a problem.</li>
+</ul>
+
+<h2>Services that process data</h2>
+<ul>
+<li><strong>Anthropic (Claude):</strong> processes the email text, chats, calendar details and approximate area needed to answer, including web searches, under Anthropic's commercial terms.</li>
+<li><strong>Fly.io:</strong> hosts Huddle's server and database, in the United States.</li>
+<li><strong>Apple:</strong> delivers notifications, which can include short summaries of email and calendar items, and looks up place names for the user's location.</li>
+<li><strong>National Weather Service:</strong> receives the approximate area, to return a forecast.</li>
+<li><strong>SerpApi:</strong> receives airports and dates, to look up fares. No email data.</li>
+<li><strong>Google Gemini:</strong> receives descriptions of helper characters, to draw them. No email data.</li>
 </ul>
 
 <h2>Where it's stored</h2>
 <ul>
-<li>Huddle's server runs on the user's own Mac. Summaries, drafts, and to-dos are stored in a local database on that Mac.</li>
-<li>Google sign-in credentials are stored in the Mac's Keychain.</li>
-<li>The iPhone app connects only to that Mac, over the user's home network, using a private pairing key.</li>
+<li>Summaries, drafts, to-dos, chats, the spending list and preferences are stored in a private database on Huddle's cloud server, until the user deletes them. Full emails aren't kept there.</li>
+<li>Only the latest approximate location is kept, with no history.</li>
+<li>Sign-in credentials are stored as encrypted secrets on the server and in the user's Mac Keychain.</li>
+<li>The iPhone app connects to the server over an encrypted connection, using a private pairing key.</li>
 </ul>
 
 <h2>Removing access and data</h2>
 <ul>
 <li>Revoke Huddle's Gmail access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-<li>Deleting Huddle's server folder and its Keychain entries removes all stored data.</li>
+<li>Turn off Location in Huddle's settings to erase the saved area. Email connections and notifications can be turned off there too.</li>
+<li>Deleting Huddle's cloud server and its storage, along with the copies and Keychain entries on the user's Mac, removes all stored data.</li>
 </ul>
 
 <h2>Google API Services User Data Policy</h2>
