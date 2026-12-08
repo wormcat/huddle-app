@@ -6,7 +6,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body><main>
-<header><img src="icon.jpg" alt=""><div><h1>Privacy policy</h1><div class="muted">Huddle · Last updated December 7, 2026</div></div></header>
+<header><img src="icon.jpg" alt=""><div><h1>Privacy policy</h1><div class="muted">Huddle · Last updated December 8, 2026</div></div></header>
 
 <p>Huddle is a personal, single-user app. It isn't sold, advertised, or offered to the public. This page explains what Huddle does with information, especially Gmail data it receives through Google's APIs.</p>
 
@@ -40,6 +40,7 @@
 <li><strong>Apple:</strong> delivers notifications, which can include short summaries of email and calendar items, and looks up place names for the user's location.</li>
 <li><strong>National Weather Service:</strong> receives the approximate area, to return a forecast.</li>
 <li><strong>SerpApi:</strong> receives airports and dates, to look up fares. No email data.</li>
+<li><strong>LinkedIn (optional):</strong> if the user links it, receives a post only when the user confirms it on their iPhone. Huddle gets the user's name and LinkedIn ID, and can't read their profile, feed or messages.</li>
 <li><strong>Google Gemini:</strong> receives descriptions of helper characters, to draw them. No email data.</li>
 </ul>
 
@@ -48,12 +49,14 @@
 <li>Summaries, drafts, to-dos, chats, the spending list and preferences are stored in a private database on Huddle's cloud server, until the user deletes them. Full emails aren't kept there.</li>
 <li>Only the latest approximate location is kept, with no history.</li>
 <li>Sign-in credentials are stored as encrypted secrets on the server and in the user's Mac Keychain.</li>
+<li>The LinkedIn sign-in is stored only in the user's iPhone Keychain. The server passes LinkedIn's one-time sign-in code to the app without keeping it, and stores only whether LinkedIn is linked and when the sign-in ends.</li>
 <li>The iPhone app connects to the server over an encrypted connection, using a private pairing key.</li>
 </ul>
 
 <h2>Removing access and data</h2>
 <ul>
 <li>Revoke Huddle's Gmail access at any time at <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+<li>Choose Disconnect under LinkedIn in Huddle's Connected accounts to erase that sign-in from the iPhone.</li>
 <li>Turn off Location in Huddle's settings to erase the saved area. Email connections, the daily email and notifications can be turned off there too.</li>
 <li>Deleting Huddle's cloud server and its storage, along with the copies and Keychain entries on the user's Mac, removes all stored data.</li>
 </ul>
